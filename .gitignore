@@ -1,0 +1,15 @@
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+local.properties
+.idea
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild
+.cxx
+.DS_Store
