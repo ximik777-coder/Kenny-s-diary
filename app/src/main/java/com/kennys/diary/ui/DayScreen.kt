@@ -88,7 +88,7 @@ fun DayScreen(epochDay: Long, state: DiaryUiState, viewModel: DiaryViewModel) {
             onAdd = {
                 viewModel.openEditor(epochDay, MeasurementPeriod.MORNING, null)
             },
-            onEdit = { viewModel.openEditor(morning.epochDay, MeasurementPeriod.MORNING, morning) },
+            onEdit = { morning?.let { viewModel.openEditor(it.epochDay, MeasurementPeriod.MORNING, it) } },
             modifier = Modifier.fillMaxWidth()
         )
 
@@ -101,7 +101,7 @@ fun DayScreen(epochDay: Long, state: DiaryUiState, viewModel: DiaryViewModel) {
             onAdd = {
                 viewModel.openEditor(epochDay, MeasurementPeriod.EVENING, null)
             },
-            onEdit = { viewModel.openEditor(evening.epochDay, MeasurementPeriod.EVENING, evening) },
+            onEdit = { evening?.let { viewModel.openEditor(it.epochDay, MeasurementPeriod.EVENING, it) } },
             modifier = Modifier.fillMaxWidth()
         )
 
